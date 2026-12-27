@@ -1,0 +1,303 @@
+{
+  "id": "b8ca4274-0c5b-4c5d-b920-35e0c05b0b4f",
+  "revision": 0,
+  "last_node_id": 7,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "MiniMaxH3MotionContextNexus",
+      "pos": [
+        0,
+        0
+      ],
+      "size": [
+        2200,
+        1100
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfyui_fearnworksnodes",
+        "ver": "0.1.2",
+        "Node name for S&R": "MiniMaxH3MotionContextNexus",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "8.0.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "{\"version\":1,\"io_id\":\"wasteland-leap-nexus-01\",\"job\":null,\"queued_by\":null,\"execState\":{\"mode\":\"ref\",\"source_type\":\"diffusion\",\"model_file\":\"10Eros_Max_SingularityV2_PRISM2_PikaFlex_0.85_int8HQ.safetensors\",\"clip_file\":\"qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors\",\"vae_file\":\"minimax_h3_video_vae_fp16.safetensors\",\"vae_audio_file\":\"minimax_h3_audio_vae_fp32.safetensors\",\"loras\":[{\"name\":\"\",\"strength_model\":1,\"strength_clip\":1,\"enabled\":true,\"trigger_words\":\"\"}],\"patches\":{\"sigma_shift\":{\"enabled\":true,\"custom\":false,\"shift_video\":12,\"shift_audio\":3},\"chunk_feedforward\":{\"enabled\":false},\"attention\":{\"enabled\":false},\"backend\":{\"enabled\":true,\"attention\":\"comfy kitchen attention\"},\"sparse\":{\"enabled\":true,\"method\":\"spark-attn\",\"tau\":1.3,\"spark_keep\":20,\"keep_percent\":10,\"start_percent\":0,\"end_percent\":1,\"dense_blocks\":\"0, 1, 47-49\",\"min_tokens\":12288,\"extra_tokens\":256,\"sink_conditioning\":\"exact_kv_and_rows\"}},\"plugins\":{\"GeiruMotionContextAdapter\":{\"on\":true}},\"user_prompt\":\"subject_definitions:\\n<Subject 1> is the courier in <Picture 2>: lean weathered face, curly dark hair, thin moustache and stubble, round amber brass goggles over his eyes, frayed rust-red scarf, cracked brown leather jacket over a grey henley, fingerless gloves, cargo trousers, laced boots, and the dented steel case strapped to his back with a thin orange light glowing from its seam. His pose always follows the action, never the standing pose of the reference picture.\\n<Subject 2> is the warlord in <Picture 4>: adult woman, shaved head, gaunt face, pale grey eyes, cracked white paint stripe down forehead and nose, brass chains with tally tags, long coat of black tyre tread and rust-brown leather with riveted shoulder plates. Her pose always follows the action.\\n<Subject 3> is the rust-brown dirt bike in <Picture 3>: knobby tyres, round headlight, patched seat, olive jerry can roped to its side. It always travels toward the left of the frame.\\n<Subject 4> is the war party in <Picture 1>: one rusted six-wheeled armored truck with riveted plates, iron spikes on the ram and a tattered blue flag, plus white rust-streaked tube-frame buggies. All of them always travel toward the left of the frame.\\n<Subject 5> is the setting: a wide flat salt pan, pale cracked ground, low golden sun behind the riders, long shadows, a towering wall of orange dust far ahead on the left horizon.\\n<Subject 6> is the style definition: gritty live-action cinematic realism, anamorphic widescreen lens, warm bleached desert grade, real dust, practical stunt photography with physically accurate vehicle weight.\\n\\nretention_analysis:\\n<Subject 1> through <Subject 5>: fully_preserved - faces, outfits, vehicles, light and landscape stay the same from start to end.\\n<Subject 6>: weak_reference - the overall look follows the gritty anamorphic style.\\n\\nThis video continues an unbroken tracking shot. Both vehicles are already at full speed at the first frame. At the start only <Subject 1> is on the bike; after the jump both riders are on it.\\n\\nsummary:\\n[reference generation] The unbroken shot ends: the warlord leaps from the truck onto the back of the bike, and the two of them pull away and vanish into the wall of dust.\\n\\ndetailed_description:\\n[Shot 1] One continuous take with no cuts. At 00:00.000, hold the exact closing framing of the previous clip: the steady medium-wide side view, the bike in front, the truck level behind it, <Subject 2> on the running board with her hand reaching. The camera keeps pace while her coat snaps and she bends her knees to jump. At 00:02.000, she pushes off and leaps across the gap, coat flying open, and lands on the seat behind <Subject 1>; the rear suspension sinks, the bike wobbles once and he catches it. At 00:04.000, she locks an arm around him and he opens the throttle; the bike pulls ahead and the truck falls back out of the right side of the frame. At 00:05.500, the camera slows and lets them go, turning to follow from behind as they race toward the towering wall of orange dust. At 00:07.000, the dust swallows them; the last thing visible is the orange glow of the case.\\n\\noverall_soundscape:\\nWind and both engines, boots landing on metal, the bike engine straining then screaming away, the truck fading behind, a deep roar of dust closing in. No dialogue. No music.\\n\\nnon_diegetic_music:\\nN/A\\n\",\"prompt_mode\":\"single\",\"story\":{\"idea\":\"# The Last Recital\\n\\n**Logline:** In a grey room outside of time, a faceless pianist changes form with every melody, and must choose which self to keep before the candle burns out.\\n\\n**The room:** Oren wakes at a black piano, smooth, pale and unfinished, with no memory and no face. Behind him stands the Examiner, a towering figure in a dark green gown, with gold threads across her cheeks and blue light running through her throat. She has one rule: \\\"Play until you know what you are.\\\"\\n\\n**First melody, the lullaby:** He plays something small and gentle. His fingers shrink, his skin softens, and he becomes a child, warm and unafraid. Then the last note fades, and the child fades with it.\\n\\n**Second melody, the war march:** He strikes the keys in anger. Bone ridges tear through his shoulders and his hands harden into claws. He feels powerful, until the keys begin to crack beneath him. If he goes on, there will be no piano left.\\n\\n**Third melody, the waltz:** He plays for love. Gold blossoms across his skin and he becomes beautiful, turning towards someone who isn't there. This is the form he most wants to keep, and the one that hurts most to lose.\\n\\n**The silence:** With the candle almost gone, Oren stops. Every melody was borrowed, and so was every body. For the first time, he plays without knowing the next note. It is clumsy, broken and entirely his own.\\n\\n**The transformation:** Blue light floods his throat. His skull lengthens and sweeps back into a crown, his eyes open deep and black, and gold threads burn across his face. In the piano's polished lid, he sees the Examiner's face looking back.\\n\\n**The ending:** He turns around. She is smiling, already dissolving into dust. \\\"I was wondering when I would finish the song,\\\" she says. Her empty gown falls across his shoulders. The candle relights itself, and at the piano sits a new figure, smooth, pale and unfinished. Oren steps behind it and says, \\\"Play until you know what you are.\\\"\\n\\n**Theme:** We try on many selves, but we only become real in the song nobody taught us.\\n\\nI treated your two figures as the same being at the beginning and end of one cycle, which is why they share the blue light in the throat. For film, each melody could have its own colour: amber for the lullaby, red for the march, gold for the waltz and blue for the final song.\",\"dialogue\":\"\",\"clips\":0,\"ahead\":6,\"steer\":\"\",\"steer_clip\":0,\"think\":true,\"seed\":1},\"width\":960,\"height\":384,\"aspect_lock\":\"\",\"frames\":192,\"steps\":8,\"sampler_name\":\"res_multistep\",\"scheduler\":\"simple\",\"custom_sigmas\":false,\"sigmas\":\"\",\"seed\":878066720056993,\"seed_control\":\"randomize\",\"chain_folder\":\"wasteland_leap\",\"clip_index\":5,\"segments\":0,\"context_length\":22,\"audio_context_length\":18,\"sound_release\":12,\"geiru_drop\":true,\"dense_after\":12,\"song\":\"\",\"song_start\":0,\"song_end\":0,\"start_image\":\"\",\"end_image\":\"\",\"ref_images\":[{\"name\":\"examiner_ref.png\",\"enabled\":true},{\"name\":\"image-1796937042511.jpg\",\"enabled\":true}],\"ref_videos\":[],\"ref_audios\":[],\"ref_image_size\":\"match\",\"refmods\":[],\"start_note\":\"\",\"end_note\":\"\",\"enhanced\":\"\",\"enhanced_versions\":[],\"enhanced_index\":0,\"use_enhanced\":false,\"sys_prompts\":{},\"llm_auto_describe\":true,\"lr_refine\":true,\"lr_start_noise\":63,\"lr_refine_steps\":4,\"auto_upscale\":\"off\",\"upscale_model\":\"minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\",\"scale\":\"2x\",\"custom_scale\":2,\"frame_rate\":\"24\",\"smooth_model\":\"film_net_fp16.safetensors\",\"refine\":true,\"start_noise\":63,\"upscale_steps\":4,\"token_budget\":74752,\"memory\":\"auto\",\"custom_budget\":false,\"codec\":\"H.264\",\"crf\":14,\"encoder_speed\":\"slow\",\"keep_frames\":true,\"up_output\":\"\",\"sharpen\":false,\"sharpen_amount\":0.35},\"uiState\":{\"open\":{\"presets\":false,\"model\":true,\"loras\":true,\"clip\":true,\"chain\":false,\"look\":false,\"upscale\":true,\"speed\":false,\"midtab\":\"prompt\",\"lrrefine\":false,\"enhancer\":false,\"more_enhancer\":true,\"view\":\"up\",\"more_clip\":true,\"ta_prompt\":521,\"plug_GeiruMotionContextAdapter\":true},\"lastClip\":null,\"lastUp\":{\"kind\":\"upscale\",\"clip\":1,\"total\":378.7,\"path\":\"clip_00001.mp4\"},\"link\":false,\"low\":{\"history\":[{\"kind\":\"take\",\"chain\":\"wasteland_leap\",\"clip\":1,\"take\":1,\"seed\":3284290755681,\"filename\":\"take_001.mp4\",\"subfolder\":\"Nexus/wasteland_leap/video/takes/clip_00001\",\"type\":\"output\",\"width\":960,\"height\":384,\"fps\":24,\"frames\":175,\"size_bytes\":1007516,\"codec\":\"h264\",\"format\":\"mp4\",\"has_audio\":true,\"saved\":false},{\"kind\":\"take\",\"chain\":\"wasteland_leap\",\"clip\":2,\"take\":1,\"seed\":304146630746460,\"filename\":\"take_001.mp4\",\"subfolder\":\"Nexus/wasteland_leap/video/takes/clip_00002\",\"type\":\"output\",\"width\":960,\"height\":384,\"fps\":24,\"frames\":153,\"size_bytes\":1311602,\"codec\":\"h264\",\"format\":\"mp4\",\"has_audio\":true,\"saved\":false},{\"kind\":\"take\",\"chain\":\"wasteland_leap\",\"clip\":3,\"take\":1,\"seed\":314775184415528,\"filename\":\"take_001.mp4\",\"subfolder\":\"Nexus/wasteland_leap/video/takes/clip_00003\",\"type\":\"output\",\"width\":960,\"height\":384,\"fps\":24,\"frames\":153,\"size_bytes\":1825101,\"codec\":\"h264\",\"format\":\"mp4\",\"has_audio\":true,\"saved\":false},{\"kind\":\"take\",\"chain\":\"wasteland_leap\",\"clip\":3,\"take\":2,\"seed\":753635902061063,\"filename\":\"take_002.mp4\",\"subfolder\":\"Nexus/wasteland_leap/video/takes/clip_00003\",\"type\":\"output\",\"width\":960,\"height\":384,\"fps\":24,\"frames\":153,\"size_bytes\":1808941,\"codec\":\"h264\",\"format\":\"mp4\",\"has_audio\":true,\"saved\":false},{\"kind\":\"take\",\"chain\":\"wasteland_leap\",\"clip\":4,\"take\":1,\"seed\":533976644776977,\"filename\":\"take_001.mp4\",\"subfolder\":\"Nexus/wasteland_leap/video/takes/clip_00004\",\"type\":\"output\",\"width\":960,\"height\":384,\"fps\":24,\"frames\":153,\"size_bytes\":1589095,\"codec\":\"h264\",\"format\":\"mp4\",\"has_audio\":true,\"saved\":false}],\"active\":2,\"prefs\":{\"mode\":\"loop\",\"muted\":false,\"volume\":1,\"speed\":1},\"movieAudio\":true},\"up\":{\"prefs\":{\"mode\":\"loop\",\"muted\":false,\"volume\":1,\"speed\":1}},\"timer\":60499}}"
+      ],
+      "widgets_values_named": {
+        "nexus_ui": "{\"version\":1,\"io_id\":\"wasteland-leap-nexus-01\",\"job\":null,\"queued_by\":null,\"execState\":{\"mode\":\"ref\",\"source_type\":\"diffusion\",\"model_file\":\"10Eros_Max_SingularityV2_PRISM2_PikaFlex_0.85_int8HQ.safetensors\",\"clip_file\":\"qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors\",\"vae_file\":\"minimax_h3_video_vae_fp16.safetensors\",\"vae_audio_file\":\"minimax_h3_audio_vae_fp32.safetensors\",\"loras\":[{\"name\":\"\",\"strength_model\":1,\"strength_clip\":1,\"enabled\":true,\"trigger_words\":\"\"}],\"patches\":{\"sigma_shift\":{\"enabled\":true,\"custom\":false,\"shift_video\":12,\"shift_audio\":3},\"chunk_feedforward\":{\"enabled\":false},\"attention\":{\"enabled\":false},\"backend\":{\"enabled\":true,\"attention\":\"comfy kitchen attention\"},\"sparse\":{\"enabled\":true,\"method\":\"spark-attn\",\"tau\":1.3,\"spark_keep\":20,\"keep_percent\":10,\"start_percent\":0,\"end_percent\":1,\"dense_blocks\":\"0, 1, 47-49\",\"min_tokens\":12288,\"extra_tokens\":256,\"sink_conditioning\":\"exact_kv_and_rows\"}},\"plugins\":{\"GeiruMotionContextAdapter\":{\"on\":true}},\"user_prompt\":\"subject_definitions:\\n<Subject 1> is the courier in <Picture 2>: lean weathered face, curly dark hair, thin moustache and stubble, round amber brass goggles over his eyes, frayed rust-red scarf, cracked brown leather jacket over a grey henley, fingerless gloves, cargo trousers, laced boots, and the dented steel case strapped to his back with a thin orange light glowing from its seam. His pose always follows the action, never the standing pose of the reference picture.\\n<Subject 2> is the warlord in <Picture 4>: adult woman, shaved head, gaunt face, pale grey eyes, cracked white paint stripe down forehead and nose, brass chains with tally tags, long coat of black tyre tread and rust-brown leather with riveted shoulder plates. Her pose always follows the action.\\n<Subject 3> is the rust-brown dirt bike in <Picture 3>: knobby tyres, round headlight, patched seat, olive jerry can roped to its side. It always travels toward the left of the frame.\\n<Subject 4> is the war party in <Picture 1>: one rusted six-wheeled armored truck with riveted plates, iron spikes on the ram and a tattered blue flag, plus white rust-streaked tube-frame buggies. All of them always travel toward the left of the frame.\\n<Subject 5> is the setting: a wide flat salt pan, pale cracked ground, low golden sun behind the riders, long shadows, a towering wall of orange dust far ahead on the left horizon.\\n<Subject 6> is the style definition: gritty live-action cinematic realism, anamorphic widescreen lens, warm bleached desert grade, real dust, practical stunt photography with physically accurate vehicle weight.\\n\\nretention_analysis:\\n<Subject 1> through <Subject 5>: fully_preserved - faces, outfits, vehicles, light and landscape stay the same from start to end.\\n<Subject 6>: weak_reference - the overall look follows the gritty anamorphic style.\\n\\nThis video continues an unbroken tracking shot. Both vehicles are already at full speed at the first frame. At the start only <Subject 1> is on the bike; after the jump both riders are on it.\\n\\nsummary:\\n[reference generation] The unbroken shot ends: the warlord leaps from the truck onto the back of the bike, and the two of them pull away and vanish into the wall of dust.\\n\\ndetailed_description:\\n[Shot 1] One continuous take with no cuts. At 00:00.000, hold the exact closing framing of the previous clip: the steady medium-wide side view, the bike in front, the truck level behind it, <Subject 2> on the running board with her hand reaching. The camera keeps pace while her coat snaps and she bends her knees to jump. At 00:02.000, she pushes off and leaps across the gap, coat flying open, and lands on the seat behind <Subject 1>; the rear suspension sinks, the bike wobbles once and he catches it. At 00:04.000, she locks an arm around him and he opens the throttle; the bike pulls ahead and the truck falls back out of the right side of the frame. At 00:05.500, the camera slows and lets them go, turning to follow from behind as they race toward the towering wall of orange dust. At 00:07.000, the dust swallows them; the last thing visible is the orange glow of the case.\\n\\noverall_soundscape:\\nWind and both engines, boots landing on metal, the bike engine straining then screaming away, the truck fading behind, a deep roar of dust closing in. No dialogue. No music.\\n\\nnon_diegetic_music:\\nN/A\\n\",\"prompt_mode\":\"single\",\"story\":{\"idea\":\"# The Last Recital\\n\\n**Logline:** In a grey room outside of time, a faceless pianist changes form with every melody, and must choose which self to keep before the candle burns out.\\n\\n**The room:** Oren wakes at a black piano, smooth, pale and unfinished, with no memory and no face. Behind him stands the Examiner, a towering figure in a dark green gown, with gold threads across her cheeks and blue light running through her throat. She has one rule: \\\"Play until you know what you are.\\\"\\n\\n**First melody, the lullaby:** He plays something small and gentle. His fingers shrink, his skin softens, and he becomes a child, warm and unafraid. Then the last note fades, and the child fades with it.\\n\\n**Second melody, the war march:** He strikes the keys in anger. Bone ridges tear through his shoulders and his hands harden into claws. He feels powerful, until the keys begin to crack beneath him. If he goes on, there will be no piano left.\\n\\n**Third melody, the waltz:** He plays for love. Gold blossoms across his skin and he becomes beautiful, turning towards someone who isn't there. This is the form he most wants to keep, and the one that hurts most to lose.\\n\\n**The silence:** With the candle almost gone, Oren stops. Every melody was borrowed, and so was every body. For the first time, he plays without knowing the next note. It is clumsy, broken and entirely his own.\\n\\n**The transformation:** Blue light floods his throat. His skull lengthens and sweeps back into a crown, his eyes open deep and black, and gold threads burn across his face. In the piano's polished lid, he sees the Examiner's face looking back.\\n\\n**The ending:** He turns around. She is smiling, already dissolving into dust. \\\"I was wondering when I would finish the song,\\\" she says. Her empty gown falls across his shoulders. The candle relights itself, and at the piano sits a new figure, smooth, pale and unfinished. Oren steps behind it and says, \\\"Play until you know what you are.\\\"\\n\\n**Theme:** We try on many selves, but we only become real in the song nobody taught us.\\n\\nI treated your two figures as the same being at the beginning and end of one cycle, which is why they share the blue light in the throat. For film, each melody could have its own colour: amber for the lullaby, red for the march, gold for the waltz and blue for the final song.\",\"dialogue\":\"\",\"clips\":0,\"ahead\":6,\"steer\":\"\",\"steer_clip\":0,\"think\":true,\"seed\":1},\"width\":960,\"height\":384,\"aspect_lock\":\"\",\"frames\":192,\"steps\":8,\"sampler_name\":\"res_multistep\",\"scheduler\":\"simple\",\"custom_sigmas\":false,\"sigmas\":\"\",\"seed\":878066720056993,\"seed_control\":\"randomize\",\"chain_folder\":\"wasteland_leap\",\"clip_index\":5,\"segments\":0,\"context_length\":22,\"audio_context_length\":18,\"sound_release\":12,\"geiru_drop\":true,\"dense_after\":12,\"song\":\"\",\"song_start\":0,\"song_end\":0,\"start_image\":\"\",\"end_image\":\"\",\"ref_images\":[{\"name\":\"examiner_ref.png\",\"enabled\":true},{\"name\":\"image-1796937042511.jpg\",\"enabled\":true}],\"ref_videos\":[],\"ref_audios\":[],\"ref_image_size\":\"match\",\"refmods\":[],\"start_note\":\"\",\"end_note\":\"\",\"enhanced\":\"\",\"enhanced_versions\":[],\"enhanced_index\":0,\"use_enhanced\":false,\"sys_prompts\":{},\"llm_auto_describe\":true,\"lr_refine\":true,\"lr_start_noise\":63,\"lr_refine_steps\":4,\"auto_upscale\":\"off\",\"upscale_model\":\"minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\",\"scale\":\"2x\",\"custom_scale\":2,\"frame_rate\":\"24\",\"smooth_model\":\"film_net_fp16.safetensors\",\"refine\":true,\"start_noise\":63,\"upscale_steps\":4,\"token_budget\":74752,\"memory\":\"auto\",\"custom_budget\":false,\"codec\":\"H.264\",\"crf\":14,\"encoder_speed\":\"slow\",\"keep_frames\":true,\"up_output\":\"\",\"sharpen\":false,\"sharpen_amount\":0.35},\"uiState\":{\"open\":{\"presets\":false,\"model\":true,\"loras\":true,\"clip\":true,\"chain\":false,\"look\":false,\"upscale\":true,\"speed\":false,\"midtab\":\"prompt\",\"lrrefine\":false,\"enhancer\":false,\"more_enhancer\":true,\"view\":\"up\",\"more_clip\":true,\"ta_prompt\":521,\"plug_GeiruMotionContextAdapter\":true},\"lastClip\":null,\"lastUp\":{\"kind\":\"upscale\",\"clip\":1,\"total\":378.7,\"path\":\"clip_00001.mp4\"},\"link\":false,\"low\":{\"history\":[{\"kind\":\"take\",\"chain\":\"wasteland_leap\",\"clip\":1,\"take\":1,\"seed\":3284290755681,\"filename\":\"take_001.mp4\",\"subfolder\":\"Nexus/wasteland_leap/video/takes/clip_00001\",\"type\":\"output\",\"width\":960,\"height\":384,\"fps\":24,\"frames\":175,\"size_bytes\":1007516,\"codec\":\"h264\",\"format\":\"mp4\",\"has_audio\":true,\"saved\":false},{\"kind\":\"take\",\"chain\":\"wasteland_leap\",\"clip\":2,\"take\":1,\"seed\":304146630746460,\"filename\":\"take_001.mp4\",\"subfolder\":\"Nexus/wasteland_leap/video/takes/clip_00002\",\"type\":\"output\",\"width\":960,\"height\":384,\"fps\":24,\"frames\":153,\"size_bytes\":1311602,\"codec\":\"h264\",\"format\":\"mp4\",\"has_audio\":true,\"saved\":false},{\"kind\":\"take\",\"chain\":\"wasteland_leap\",\"clip\":3,\"take\":1,\"seed\":314775184415528,\"filename\":\"take_001.mp4\",\"subfolder\":\"Nexus/wasteland_leap/video/takes/clip_00003\",\"type\":\"output\",\"width\":960,\"height\":384,\"fps\":24,\"frames\":153,\"size_bytes\":1825101,\"codec\":\"h264\",\"format\":\"mp4\",\"has_audio\":true,\"saved\":false},{\"kind\":\"take\",\"chain\":\"wasteland_leap\",\"clip\":3,\"take\":2,\"seed\":753635902061063,\"filename\":\"take_002.mp4\",\"subfolder\":\"Nexus/wasteland_leap/video/takes/clip_00003\",\"type\":\"output\",\"width\":960,\"height\":384,\"fps\":24,\"frames\":153,\"size_bytes\":1808941,\"codec\":\"h264\",\"format\":\"mp4\",\"has_audio\":true,\"saved\":false},{\"kind\":\"take\",\"chain\":\"wasteland_leap\",\"clip\":4,\"take\":1,\"seed\":533976644776977,\"filename\":\"take_001.mp4\",\"subfolder\":\"Nexus/wasteland_leap/video/takes/clip_00004\",\"type\":\"output\",\"width\":960,\"height\":384,\"fps\":24,\"frames\":153,\"size_bytes\":1589095,\"codec\":\"h264\",\"format\":\"mp4\",\"has_audio\":true,\"saved\":false}],\"active\":2,\"prefs\":{\"mode\":\"loop\",\"muted\":false,\"volume\":1,\"speed\":1},\"movieAudio\":true},\"up\":{\"prefs\":{\"mode\":\"loop\",\"muted\":false,\"volume\":1,\"speed\":1}},\"timer\":60499}}"
+      }
+    },
+    {
+      "id": 2,
+      "type": "Note",
+      "pos": [
+        2240,
+        0
+      ],
+      "size": [
+        620,
+        300
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "8.0.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "inputs": [],
+      "outputs": [],
+      "title": "HOW TO RUN",
+      "widgets_values": [
+        "1. Clip 1 is filled in. Press Run/Re-roll until you like a take, then Approve.\n2. BEFORE running clip 2: delete the text in Your prompt and paste the CLIP 2 note.\n3. Run, pick a take, Approve. Do the same with the CLIP 3 note.\n4. Upscale, then Create movie.\n\nPick clip 1 and 2 takes that END on the steady side view. The next clip starts from it.\nKeep the same model and settings for all three clips."
+      ],
+      "widgets_values_named": {
+        "text": "1. Clip 1 is filled in. Press Run/Re-roll until you like a take, then Approve.\n2. BEFORE running clip 2: delete the text in Your prompt and paste the CLIP 2 note.\n3. Run, pick a take, Approve. Do the same with the CLIP 3 note.\n4. Upscale, then Create movie.\n\nPick clip 1 and 2 takes that END on the steady side view. The next clip starts from it.\nKeep the same model and settings for all three clips."
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 3,
+      "type": "Note",
+      "pos": [
+        2240,
+        350
+      ],
+      "size": [
+        620,
+        750
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "8.0.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "inputs": [],
+      "outputs": [],
+      "title": "CLIP 2 PROMPT",
+      "widgets_values": [
+        "subject_definitions:\n<Subject 1> is the courier in <Picture 2>: lean weathered face, curly dark hair, thin moustache and stubble, round amber brass goggles over his eyes, frayed rust-red scarf, cracked brown leather jacket over a grey henley, fingerless gloves, cargo trousers, laced boots, and the dented steel case strapped to his back with a thin orange light glowing from its seam. His pose always follows the action, never the standing pose of the reference picture.\n<Subject 2> is the warlord in <Picture 4>: adult woman, shaved head, gaunt face, pale grey eyes, cracked white paint stripe down forehead and nose, brass chains with tally tags, long coat of black tyre tread and rust-brown leather with riveted shoulder plates. Her pose always follows the action.\n<Subject 3> is the rust-brown dirt bike in <Picture 3>: knobby tyres, round headlight, patched seat, olive jerry can roped to its side. It always travels toward the left of the frame.\n<Subject 4> is the war party in <Picture 1>: one rusted six-wheeled armored truck with riveted plates, iron spikes on the ram and a tattered blue flag, plus white rust-streaked tube-frame buggies. All of them always travel toward the left of the frame.\n<Subject 5> is the setting: a wide flat salt pan, pale cracked ground, low golden sun behind the riders, long shadows, a towering wall of orange dust far ahead on the left horizon.\n<Subject 6> is the style definition: gritty live-action cinematic realism, anamorphic widescreen lens, warm bleached desert grade, real dust, practical stunt photography with physically accurate vehicle weight.\n\nretention_analysis:\n<Subject 1> through <Subject 5>: fully_preserved - faces, outfits, vehicles, light and landscape stay the same from start to end.\n<Subject 6>: weak_reference - the overall look follows the gritty anamorphic style.\n\nThis video continues an unbroken tracking shot. The bike is already at full speed at the first frame. Only one rider is on the bike throughout this video.\n\nsummary:\n[reference generation] The unbroken shot continues: the truck draws level beside the bike, the warlord climbs out onto its running board and reaches for the courier, and he calls to her.\n\ndetailed_description:\n[Shot 1] One continuous take with no cuts. At 00:00.000, hold the exact closing framing of the previous clip: the steady medium-wide side view, the bike and rider in the left half, the truck closing in the right background. The camera keeps pace while the scarf whips, the suspension works and dust streams past. At 00:02.000, <Subject 4>'s truck pulls level on the far side of the bike, its rusted flank and huge wheels sliding into the background behind the rider. At 00:03.500, <Subject 2> steps out onto the truck's running board, one hand gripping a rail, her long coat snapping in the wind. At 00:05.000, she stretches her free hand toward the bike. <Subject 1> looks across at her and shouts in English in a rough, urgent male voice: <d>[English] Jump!</d> From 00:06.500 to the end, the camera holds a steady medium-wide side view: the bike in front, the truck level right behind it, her hand still reaching, both vehicles at full speed.\n\noverall_soundscape:\nThe bike engine close, the heavy truck engine swelling beside it, wind, chains rattling, one shouted word. No music.\n\nnon_diegetic_music:\nN/A\n"
+      ],
+      "widgets_values_named": {
+        "text": "subject_definitions:\n<Subject 1> is the courier in <Picture 2>: lean weathered face, curly dark hair, thin moustache and stubble, round amber brass goggles over his eyes, frayed rust-red scarf, cracked brown leather jacket over a grey henley, fingerless gloves, cargo trousers, laced boots, and the dented steel case strapped to his back with a thin orange light glowing from its seam. His pose always follows the action, never the standing pose of the reference picture.\n<Subject 2> is the warlord in <Picture 4>: adult woman, shaved head, gaunt face, pale grey eyes, cracked white paint stripe down forehead and nose, brass chains with tally tags, long coat of black tyre tread and rust-brown leather with riveted shoulder plates. Her pose always follows the action.\n<Subject 3> is the rust-brown dirt bike in <Picture 3>: knobby tyres, round headlight, patched seat, olive jerry can roped to its side. It always travels toward the left of the frame.\n<Subject 4> is the war party in <Picture 1>: one rusted six-wheeled armored truck with riveted plates, iron spikes on the ram and a tattered blue flag, plus white rust-streaked tube-frame buggies. All of them always travel toward the left of the frame.\n<Subject 5> is the setting: a wide flat salt pan, pale cracked ground, low golden sun behind the riders, long shadows, a towering wall of orange dust far ahead on the left horizon.\n<Subject 6> is the style definition: gritty live-action cinematic realism, anamorphic widescreen lens, warm bleached desert grade, real dust, practical stunt photography with physically accurate vehicle weight.\n\nretention_analysis:\n<Subject 1> through <Subject 5>: fully_preserved - faces, outfits, vehicles, light and landscape stay the same from start to end.\n<Subject 6>: weak_reference - the overall look follows the gritty anamorphic style.\n\nThis video continues an unbroken tracking shot. The bike is already at full speed at the first frame. Only one rider is on the bike throughout this video.\n\nsummary:\n[reference generation] The unbroken shot continues: the truck draws level beside the bike, the warlord climbs out onto its running board and reaches for the courier, and he calls to her.\n\ndetailed_description:\n[Shot 1] One continuous take with no cuts. At 00:00.000, hold the exact closing framing of the previous clip: the steady medium-wide side view, the bike and rider in the left half, the truck closing in the right background. The camera keeps pace while the scarf whips, the suspension works and dust streams past. At 00:02.000, <Subject 4>'s truck pulls level on the far side of the bike, its rusted flank and huge wheels sliding into the background behind the rider. At 00:03.500, <Subject 2> steps out onto the truck's running board, one hand gripping a rail, her long coat snapping in the wind. At 00:05.000, she stretches her free hand toward the bike. <Subject 1> looks across at her and shouts in English in a rough, urgent male voice: <d>[English] Jump!</d> From 00:06.500 to the end, the camera holds a steady medium-wide side view: the bike in front, the truck level right behind it, her hand still reaching, both vehicles at full speed.\n\noverall_soundscape:\nThe bike engine close, the heavy truck engine swelling beside it, wind, chains rattling, one shouted word. No music.\n\nnon_diegetic_music:\nN/A\n"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 4,
+      "type": "Note",
+      "pos": [
+        2900,
+        350
+      ],
+      "size": [
+        620,
+        750
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "8.0.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "inputs": [],
+      "outputs": [],
+      "title": "CLIP 3 PROMPT",
+      "widgets_values": [
+        "subject_definitions:\n<Subject 1> is the courier in <Picture 2>: lean weathered face, curly dark hair, thin moustache and stubble, round amber brass goggles over his eyes, frayed rust-red scarf, cracked brown leather jacket over a grey henley, fingerless gloves, cargo trousers, laced boots, and the dented steel case strapped to his back with a thin orange light glowing from its seam. His pose always follows the action, never the standing pose of the reference picture.\n<Subject 2> is the warlord in <Picture 4>: adult woman, shaved head, gaunt face, pale grey eyes, cracked white paint stripe down forehead and nose, brass chains with tally tags, long coat of black tyre tread and rust-brown leather with riveted shoulder plates. Her pose always follows the action.\n<Subject 3> is the rust-brown dirt bike in <Picture 3>: knobby tyres, round headlight, patched seat, olive jerry can roped to its side. It always travels toward the left of the frame.\n<Subject 4> is the war party in <Picture 1>: one rusted six-wheeled armored truck with riveted plates, iron spikes on the ram and a tattered blue flag, plus white rust-streaked tube-frame buggies. All of them always travel toward the left of the frame.\n<Subject 5> is the setting: a wide flat salt pan, pale cracked ground, low golden sun behind the riders, long shadows, a towering wall of orange dust far ahead on the left horizon.\n<Subject 6> is the style definition: gritty live-action cinematic realism, anamorphic widescreen lens, warm bleached desert grade, real dust, practical stunt photography with physically accurate vehicle weight.\n\nretention_analysis:\n<Subject 1> through <Subject 5>: fully_preserved - faces, outfits, vehicles, light and landscape stay the same from start to end.\n<Subject 6>: weak_reference - the overall look follows the gritty anamorphic style.\n\nThis video continues an unbroken tracking shot. Both vehicles are already at full speed at the first frame. At the start only <Subject 1> is on the bike; after the jump both riders are on it.\n\nsummary:\n[reference generation] The unbroken shot ends: the warlord leaps from the truck onto the back of the bike, and the two of them pull away and vanish into the wall of dust.\n\ndetailed_description:\n[Shot 1] One continuous take with no cuts. At 00:00.000, hold the exact closing framing of the previous clip: the steady medium-wide side view, the bike in front, the truck level behind it, <Subject 2> on the running board with her hand reaching. The camera keeps pace while her coat snaps and she bends her knees to jump. At 00:02.000, she pushes off and leaps across the gap, coat flying open, and lands on the seat behind <Subject 1>; the rear suspension sinks, the bike wobbles once and he catches it. At 00:04.000, she locks an arm around him and he opens the throttle; the bike pulls ahead and the truck falls back out of the right side of the frame. At 00:05.500, the camera slows and lets them go, turning to follow from behind as they race toward the towering wall of orange dust. At 00:07.000, the dust swallows them; the last thing visible is the orange glow of the case.\n\noverall_soundscape:\nWind and both engines, boots landing on metal, the bike engine straining then screaming away, the truck fading behind, a deep roar of dust closing in. No dialogue. No music.\n\nnon_diegetic_music:\nN/A\n"
+      ],
+      "widgets_values_named": {
+        "text": "subject_definitions:\n<Subject 1> is the courier in <Picture 2>: lean weathered face, curly dark hair, thin moustache and stubble, round amber brass goggles over his eyes, frayed rust-red scarf, cracked brown leather jacket over a grey henley, fingerless gloves, cargo trousers, laced boots, and the dented steel case strapped to his back with a thin orange light glowing from its seam. His pose always follows the action, never the standing pose of the reference picture.\n<Subject 2> is the warlord in <Picture 4>: adult woman, shaved head, gaunt face, pale grey eyes, cracked white paint stripe down forehead and nose, brass chains with tally tags, long coat of black tyre tread and rust-brown leather with riveted shoulder plates. Her pose always follows the action.\n<Subject 3> is the rust-brown dirt bike in <Picture 3>: knobby tyres, round headlight, patched seat, olive jerry can roped to its side. It always travels toward the left of the frame.\n<Subject 4> is the war party in <Picture 1>: one rusted six-wheeled armored truck with riveted plates, iron spikes on the ram and a tattered blue flag, plus white rust-streaked tube-frame buggies. All of them always travel toward the left of the frame.\n<Subject 5> is the setting: a wide flat salt pan, pale cracked ground, low golden sun behind the riders, long shadows, a towering wall of orange dust far ahead on the left horizon.\n<Subject 6> is the style definition: gritty live-action cinematic realism, anamorphic widescreen lens, warm bleached desert grade, real dust, practical stunt photography with physically accurate vehicle weight.\n\nretention_analysis:\n<Subject 1> through <Subject 5>: fully_preserved - faces, outfits, vehicles, light and landscape stay the same from start to end.\n<Subject 6>: weak_reference - the overall look follows the gritty anamorphic style.\n\nThis video continues an unbroken tracking shot. Both vehicles are already at full speed at the first frame. At the start only <Subject 1> is on the bike; after the jump both riders are on it.\n\nsummary:\n[reference generation] The unbroken shot ends: the warlord leaps from the truck onto the back of the bike, and the two of them pull away and vanish into the wall of dust.\n\ndetailed_description:\n[Shot 1] One continuous take with no cuts. At 00:00.000, hold the exact closing framing of the previous clip: the steady medium-wide side view, the bike in front, the truck level behind it, <Subject 2> on the running board with her hand reaching. The camera keeps pace while her coat snaps and she bends her knees to jump. At 00:02.000, she pushes off and leaps across the gap, coat flying open, and lands on the seat behind <Subject 1>; the rear suspension sinks, the bike wobbles once and he catches it. At 00:04.000, she locks an arm around him and he opens the throttle; the bike pulls ahead and the truck falls back out of the right side of the frame. At 00:05.500, the camera slows and lets them go, turning to follow from behind as they race toward the towering wall of orange dust. At 00:07.000, the dust swallows them; the last thing visible is the orange glow of the case.\n\noverall_soundscape:\nWind and both engines, boots landing on metal, the bike engine straining then screaming away, the truck fading behind, a deep roar of dust closing in. No dialogue. No music.\n\nnon_diegetic_music:\nN/A\n"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 5,
+      "type": "PixaromaMonitor",
+      "pos": [
+        856.9777921196388,
+        188.71394499749067
+      ],
+      "size": [
+        305,
+        139
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfyui_fearnworksnodes",
+        "ver": "0.1.2",
+        "Node name for S&R": "PixaromaMonitor",
+        "ue_properties": {
+          "version": "8.0.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "title_regex": null,
+          "input_regex": null,
+          "group_regex": null,
+          "title_regex_invert": false,
+          "input_regex_invert": false,
+          "group_regex_invert": false,
+          "apply_to_unrepeated": 0,
+          "send_to_any": 0,
+          "string_to_combo": 0,
+          "repeated_type_rule": 0,
+          "group_restricted": 0,
+          "color_restricted": 0
+        },
+        "monitorState": {
+          "version": 1,
+          "layout": "bars",
+          "scale": 1,
+          "device": 0,
+          "show": {
+            "vram": true,
+            "ram": true,
+            "gpu": true,
+            "cpu": true,
+            "comfy": false,
+            "sysram": false,
+            "temp": true,
+            "power": true,
+            "peak": true
+          },
+          "buttons": {
+            "free": true,
+            "unload": true,
+            "reset": true,
+            "settings": true
+          },
+          "interval": 1000,
+          "fastWhileRunning": true,
+          "warn": true,
+          "pauseHidden": true,
+          "showTitle": true
+        }
+      },
+      "inputs": [],
+      "outputs": [],
+      "color": "#1d1d1d",
+      "bgcolor": "#2a2a2a"
+    },
+    {
+      "id": 6,
+      "type": "PixaromaMonitor",
+      "pos": [
+        870.1917719881324,
+        -400.4841070319685
+      ],
+      "size": [
+        516,
+        265
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfyui_fearnworksnodes",
+        "ver": "0.1.2",
+        "Node name for S&R": "PixaromaMonitor",
+        "ue_properties": {
+          "version": "8.0.2",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "title_regex": null,
+          "input_regex": null,
+          "group_regex": null,
+          "title_regex_invert": false,
+          "input_regex_invert": false,
+          "group_regex_invert": false,
+          "apply_to_unrepeated": 0,
+          "send_to_any": 0,
+          "string_to_combo": 0,
+          "repeated_type_rule": 0,
+          "group_restricted": 0,
+          "color_restricted": 0
+        },
+        "monitorState": {
+          "version": 1,
+          "layout": "bars",
+          "scale": 1.91,
+          "device": 0,
+          "show": {
+            "vram": true,
+            "ram": true,
+            "gpu": true,
+            "cpu": true,
+            "comfy": false,
+            "sysram": false,
+            "temp": true,
+            "power": true,
+            "peak": true
+          },
+          "buttons": {
+            "free": true,
+            "unload": true,
+            "reset": true,
+            "settings": true
+          },
+          "interval": 1000,
+          "fastWhileRunning": true,
+          "warn": true,
+          "pauseHidden": true,
+          "showTitle": true
+        }
+      },
+      "inputs": [],
+      "outputs": [],
+      "color": "#1d1d1d",
+      "bgcolor": "#2a2a2a"
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ue_links": [],
+    "links_added_by_ue": [],
+    "ds": {
+      "scale": 0.5861225373442099,
+      "offset": [
+        453.36139547859426,
+        750.6626624896884
+      ]
+    },
+    "frontendVersion": "1.62.3",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": false,
+    "VHS_KeepIntermediate": false
+  },
+  "version": 0.4,
+  "seed_widgets": {}
+}
